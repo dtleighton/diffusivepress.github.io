@@ -3,15 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Archival Recordings of David T. Leighton, Sr.</title>
+  <title>Archival Recordings of David T. Leighton, Sr. | Diffusive Press</title>
   <style>
     body {
       max-width: 800px;
-      margin: 2.5rem auto;
+      margin: 2rem auto 3rem;
       padding: 0 1.25rem;
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.6;
+      background-color: #e6f2ff;
       color: #1a1a1a;
+    }
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.75rem;
+      border-bottom: 1px solid #c3d9ef;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 0.95rem;
+    }
+    .site-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: #142d55;
+      font-weight: 600;
+    }
+    .site-brand img {
+      height: 44px;
+      width: auto;
+      display: block;
+    }
+    .site-nav {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+    .site-nav a {
+      text-decoration: none;
+    }
+    .site-nav a:hover {
+      text-decoration: underline;
     }
     h1 {
       color: #142d55;
@@ -24,7 +60,7 @@
     }
     hr {
       border: 0;
-      border-top: 1px solid #ccc;
+      border-top: 1px solid #c3d9ef;
       margin: 2rem 0;
     }
     li {
@@ -33,9 +69,31 @@
     a {
       color: #1a4d8f;
     }
+    .site-footer {
+      margin-top: 2.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #c3d9ef;
+      font-size: 0.95rem;
+      color: #333;
+    }
+    .site-footer p {
+      margin: 0.35rem 0;
+    }
   </style>
 </head>
 <body>
+
+  <header class="site-header">
+    <a href="https://diffusivepress.org" class="site-brand">
+      <img src="../../resources/diffusivepresslogo.png" alt="Diffusive Press Logo">
+      <span>Diffusive Press</span>
+    </a>
+    <nav class="site-nav" aria-label="Page navigation">
+      <a href="../">Courseware</a>
+      <a href="https://diffusivepress.org">Diffusive Press Home</a>
+      <a href="mailto:info@diffusivepress.org">Contact</a>
+    </nav>
+  </header>
 
   <h1>Archival Recordings of David T. Leighton, Sr.</h1>
   <p>
@@ -43,11 +101,8 @@
     Admiral H. G. Rickover&rsquo;s top assistants in the development of the Nuclear Navy.
     For his services, first as an active-duty officer in the USN, and later as a civilian
     working for Naval Reactors, he was recognized with the top awards offered by the Department
-    of the Navy, the Department of Energy, and the Department of Defense.  The audio of the DoD DCSA presentation is given <a href="https://notredame.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=67d1a91e-70d2-4867-9ef8-b50b0114d81f">here</a> and the transcription <a href="DCSA presentation.pdf">here</a>. A tribute from the Naval Historical Foundation is given <a href="NHF_tribute.html">here</a>.  The Naval Historical Foundation also prepared an oral history which can be found <a href="Leighton-manuscript.pdf">here</a>. </p>
-
-  <!--https://web.archive.org/web/20210615125610/http://www.navyhistory.org/2017/01/nuclear-engineering-pioneer-david-t-leighton-a-proponent-of-naval-history-who-made-history/-->
-
-
+    of the Navy, the Department of Energy, and the Department of Defense. The audio of the DoD DCSA presentation is given <a href="https://notredame.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=67d1a91e-70d2-4867-9ef8-b50b0114d81f">here</a> and the transcription <a href="DCSA presentation.pdf">here</a>. A tribute from the Naval Historical Foundation is given <a href="NHF_tribute.html">here</a>. The Naval Historical Foundation also prepared an oral history which can be found <a href="Leighton-manuscript.pdf">here</a>.
+  </p>
 
   <h2>1961 ASM Lecture</h2>
   <p>
@@ -65,7 +120,8 @@
   <ul>
     <li><a href="https://notredame.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f40034fc-e4ce-4e15-801b-b2de014fb728" target="_blank" rel="noopener">Audio: ASM Lecture, January 1961</a></li>
     <li><a href="asmlecture.pdf" target="_blank" rel="noopener">Transcription of ASM Lecture, January 1961 (PDF)</a></li>
-</ul>
+  </ul>
+
   <hr>
 
   <h2>1999 Interview</h2>
@@ -98,6 +154,16 @@
     <li><a href="https://notredame.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cc88e086-6bd0-42cf-b05c-b509003b4288" target="_blank" rel="noopener">Audio: 2012 MIT Seminar</a></li>
     <li><a href="DTL%20MIT%20seminar%2012-19-12.pdf" target="_blank" rel="noopener">Transcription of the 2012 MIT Seminar (PDF)</a></li>
   </ul>
+
+  <footer class="site-footer">
+    <p>
+      Part of <a href="https://diffusivepress.org">Diffusive Press</a> &middot;
+      Return to <a href="../">Courseware</a>.
+    </p>
+    <p>
+      Questions or more information: <a href="mailto:info@diffusivepress.org">info@diffusivepress.org</a>.
+    </p>
+  </footer>
 
 </body>
 </html>
